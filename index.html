@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf8f0">
+    <meta name="description" content="An interactive bilingual MG3 final exam review journey for students.">
+    <title>MG3 Final Review Journey</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="MG3 Final Review Journey home">
+        <span class="brand-mark" aria-hidden="true">MG3</span>
+        <span class="brand-name">Final Review <span>Journey</span></span>
+      </a>
+      <a class="teacher-link" href="#about">Teacher <strong>Amnah Alshreef</strong></a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR EXAM-PREP ADVENTURE</p>
+          <h1 id="page-title">MG3 Final<br><span>Review Journey</span></h1>
+          <p class="hero-description">Practice a little, learn a lot, and head into your exam feeling ready.</p>
+          <p class="hero-ar" lang="ar" dir="rtl">رحلتك الممتعة لمراجعة اختبار ميجا جول 3</p>
+          <a class="button button-primary" href="#review">Let’s begin <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-sun"></div>
+          <div class="art-card art-card-one"><span>✦</span><b>A little<br>practice!</b></div>
+          <div class="art-card art-card-two"><span>✓</span><b>You’ve<br>got this!</b></div>
+          <div class="art-book"><i></i><i></i><i></i></div>
+          <div class="art-spark spark-one">✦</div>
+          <div class="art-spark spark-two">✳</div>
+          <div class="art-pencil"></div>
+        </div>
+      </section>
+
+      <section class="review-shell" id="review" aria-labelledby="review-title">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">YOUR STUDY SPACE</p>
+            <h2 id="review-title">Choose a section</h2>
+            <p class="section-subtitle" lang="ar" dir="rtl">اختاري قسماً وابدئي التدريب</p>
+          </div>
+          <button class="button button-soft" id="restart-button" type="button">↻ Start over</button>
+        </div>
+
+        <div class="progress-card" aria-label="Review progress">
+          <div class="progress-topline">
+            <span><strong id="progress-count">0</strong> of <span id="total-count">56</span> answered</span>
+            <span id="progress-message">A fresh start is a great start!</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Questions answered" aria-valuemin="0" aria-valuemax="56" aria-valuenow="0" id="progress-bar">
+            <span id="progress-fill"></span>
+          </div>
+        </div>
+
+        <nav class="section-tabs" id="section-tabs" aria-label="Review sections"></nav>
+        <div id="section-content" class="section-content" aria-live="polite"></div>
+        <div class="finish-row">
+          <p>Ready to see how you did? <span lang="ar" dir="rtl">أنتِ قادرة!</span></p>
+          <button class="button button-primary" id="score-button" type="button">See my score <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="about-card" id="about">
+        <div class="about-star" aria-hidden="true">✦</div>
+        <div>
+          <h2>Made for your success</h2>
+          <p>Keep practicing at your own pace. You can change an answer anytime, try again, or restart whenever you like.</p>
+          <p class="about-ar" lang="ar" dir="rtl">معلمتك: أمنة الشريف · بالتوفيق والنجاح!</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>MG3 Final Review Journey</span>
+      <span>Made with encouragement <span class="heart">♥</span></span>
+    </footer>
+
+    <dialog class="score-dialog" id="score-dialog" aria-labelledby="score-title">
+      <button class="dialog-close" id="close-dialog" type="button" aria-label="Close score">×</button>
+      <p class="eyebrow">YOUR REVIEW RESULTS</p>
+      <div class="score-badge" aria-hidden="true">✦</div>
+      <h2 id="score-title">Look how far you’ve come!</h2>
+      <p id="score-message" class="score-message"></p>
+      <div class="score-number"><strong id="score-value">0</strong><span> / 40</span></div>
+      <p id="raw-score" class="raw-score"></p>
+      <div id="score-breakdown" class="score-breakdown"></div>
+      <button class="button button-primary dialog-restart" id="dialog-restart" type="button">Practice again ↻</button>
+    </dialog>
+  </body>
+</html>
